@@ -1,0 +1,1 @@
+time ./solve -s -w -v -c horncover < csptest

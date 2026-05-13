@@ -1,0 +1,1 @@
+int path_cons_vanbeek (RELTYPE csp[MAXCSP][MAXCSP], int maxnodeid, int node1, int node2);
